@@ -1,0 +1,39 @@
+# Gradle та артефакти збірки
+.gradle/
+.kotlin/
+build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+
+# Локальна конфігурація та Android Studio / IntelliJ IDE
+local.properties
+.idea/
+*.iml
+
+# Python (mock-server)
+__pycache__/
+*.py[cod]
+.venv/
+
+# Системні та тимчасові файли
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+
+# Методичка, трекер, звіти та медіа-артефакти (не входять до коду проєкту)
+RGR RPZMP.pdf
+RGR_TRACKER.md
+ARCHITECTURE.md
+reports/
+screenshots/
+images/
